@@ -4,7 +4,7 @@ const questions = [
     options: ["Delhi", "Mumbai", "Kolkata", "Chennai"],
     answer: "Delhi"
   },
-  {{
+  {
     question: "2 + 2 equals?",
     options: ["3", "4", "5", "6"],
     answer: "4"
